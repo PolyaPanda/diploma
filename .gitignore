@@ -89,8 +89,6 @@ logs/
 *.h5
 *.pkl
 *.pickle
-checkpoints/*
-!checkpoints/meta.json
 
 # ML: логирование экспериментов
 wandb/
