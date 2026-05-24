@@ -1,0 +1,113 @@
+# Bytecode / кэш
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Cython
+*.so
+
+# Дистрибутив / сборка
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+pip-wheel-metadata/
+
+# Виртуальные окружения
+.venv/
+venv/
+ENV/
+env/
+.env/
+
+# Секреты и локальная конфигурация
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Тесты / типы / линтеры
+.pytest_cache/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.ruff_cache/
+.hypothesis/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# pyenv / uv
+.python-version
+.uv/
+
+# IDE / редакторы
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+.directory
+
+# Логи
+*.log
+logs/
+
+# ML: веса моделей и артефакты обучения
+*.pt
+*.pth
+*.onnx
+*.ckpt
+*.h5
+*.pkl
+*.pickle
+checkpoints/*
+!checkpoints/meta.json
+
+# ML: логирование экспериментов
+wandb/
+runs/
+tensorboard/
+lightning_logs/
+mlruns/
+
+# Данные (тяжёлые, восстанавливаются локально; каталог datasets/ в git)
+datasets/*
+!datasets/.gitkeep
+dot/
+slash/
+
+# Временные / выходные файлы
+tmp/
+temp/
+output/
+outputs/
+*.tmp
